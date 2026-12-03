@@ -1,0 +1,5 @@
+- Display the UIs in maximized window mode.
+- Arrange rows, columns, and buttons with spacious, balanced top, bottom, left, and right margins and padding.
+- In addition to dynamic checking and dynamic visualization, add 3 more modes:
+- Add modes to play, select topics from, and visualize: ROS 2 bag mode (open topics from a ROS 2 bag file), ROS 1 bag mode (open topics from a ROS 1 bag file), and ROS 2 bag record mode (record bags for ROS 2).
+- to support ROS 1 noetic, ros 2 humble, ros 2 jazzy
